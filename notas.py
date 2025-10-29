@@ -1,3 +1,9 @@
+def aprobados():
+    for a in alumnos:
+        if a[1]>=5:
+            print(f'{a[0]} ha aprobado')
+
+
 def notamedia():
     sumanotas = 0
     num_alumnos = 0
@@ -5,10 +11,8 @@ def notamedia():
     
     for a in alumnos:
         sumanotas += a[1]
-        
-    print(f'Sumanotas: {sumanotas}')
-    print(f'num_alumnos: {num_alumnos}')
-    print(round((sumanotas / num_alumnos),2))
+    
+    print(f'La nota media es: {round((sumanotas / num_alumnos),2)}')
 
 
 alumnos = [
@@ -21,4 +25,5 @@ for a in alumnos:
     print(a)
     
 notamedia()
+aprobados()
     
